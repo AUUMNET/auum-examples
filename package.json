@@ -1,0 +1,19 @@
+{
+  "name": "auum-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small programs that work with the AUUM testnet.",
+  "type": "module",
+  "scripts": {
+    "read": "node js/01-read-the-chain.js",
+    "send": "node js/02-get-coins-and-send.js",
+    "deploy": "node js/03-deploy-a-contract.js",
+    "swap": "node js/04-swap-on-the-dex.js",
+    "watch": "node js/05-watch-blocks.js",
+    "compile": "node js/compile.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "dependencies": { "ethers": "6.18.0" },
+  "devDependencies": { "solc": "0.8.26" }
+}
